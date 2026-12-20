@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Built frontend (made by "npm run build")
+dist/
+
+# Local SQLite database and its journal files
+data/
+
+# Environment files (keep the example file)
+.env
+.env.*
+!.env.example
+
+# Logs and editor / OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Local database backups
+backups/
+
+# User-uploaded images (stored locally first)
+public/images/uploads/
+
+# Local TLS certificates (replace with real cert in production)
+certs/

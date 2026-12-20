@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: mysuru-kodagu-tourism-portal
+    env: node
+    region: singapore
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    disk:
+      name: tourism-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: TRUST_PROXY
+        value: "1"
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: PORT
+        value: "10000"
+      - key: DB_PATH
+        value: /var/data/tourism.db
+      - key: UPLOADS_DIR
+        value: /var/data/uploads

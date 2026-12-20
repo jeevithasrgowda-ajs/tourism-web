@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dcebe4"/>
+      <stop offset="1" stop-color="#f4ead8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#g)"/>
+  <circle cx="920" cy="190" r="80" fill="#f1c77d" opacity=".85"/>
+  <path d="M0 650 300 360l180 190 150-140 570 400v-40H0Z" fill="#98c7ae"/>
+  <path d="M0 720 360 470l220 210 180-130 440 270v-50H0Z" fill="#2f7d6d" opacity=".82"/>
+  <text x="600" y="410" font-family="Georgia, serif" font-size="54" fill="#0f4c5c" text-anchor="middle">Smart Local Tourism</text>
+</svg>

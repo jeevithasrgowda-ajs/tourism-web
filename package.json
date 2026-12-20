@@ -1,0 +1,39 @@
+{
+  "name": "smart-local-tourism-portal",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "description": "Smart Local Tourism Business Portal - discover local places and support local businesses in Mysuru and Kodagu.",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon --watch server --ext js,mjs,json server/index.js",
+    "build": "vite build",
+    "start": "cross-env NODE_ENV=production node server/index.js",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "bcryptjs": "^3.0.3",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^18.0.10",
+    "express": "^4.22.3",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "^1.94.0",
+    "nodemailer": "^10.6.8",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "cross-env": "^10.1.0",
+    "nodemon": "^3.1.14",
+    "supertest": "^7.3.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}

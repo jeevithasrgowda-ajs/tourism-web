@@ -1,0 +1,38 @@
+Image credits for the Smart Local Tourism Business Portal demo
+============================================================
+
+Generated images (AI-generated for this project):
+hero.webp, mysore-palace.webp, chamundi-temple.webp, brindavan-gardens.webp,
+karanji-lake.webp, mysuru-zoo.webp
+
+Wikimedia Commons (see file pages for authors and full licence terms):
+- rail-museum.webp: "Mysuru Rail Museum - Locomotive ES 506", CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Mysuru_Rail_Museum_-_Locomotive_ES_506.jpg
+- restaurant.webp: "Dosa thali", CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Dosa_thali.jpg
+- tiffin.webp: "South Indian food at Sambarpot, Lajpat Nagar 2, New Delhi", CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:South_Indian_food_at_Sambarpot,_Lajpat_Nagar_2,_New_Delhi.jpg
+- homestay.webp: "Nakoor Volkot Suntikoppa Coorg Apr24 A7C 10727", CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Nakoor_Volkot_Suntikoppa_Coorg_Apr24_A7C_10727.jpg
+- market.webp: "Devaraja Market -Mysore -Karnataka -20190214 172824", CC BY-SA 4.0
+  https://commons.wikimedia.org/wiki/File:Devaraja_Market_-Mysore_-Karnataka_-20190214_172824.jpg
+- handicraft.webp: "Wooden toys.JPG", Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Wooden_toys.JPG
+- silk.webp: "Mysore Silk Saree.jpg", Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Mysore_Silk_Saree.jpg
+- talakaveri.webp: "Thalakkaveri Temple, Karnataka.jpg", Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Thalakkaveri_Temple,_Karnataka.jpg
+
+Unsplash (Unsplash License):
+- abbey-falls.webp: photo-1432405972618-c60b0225b8f9
+- dubare-camp.webp: photo-1549366021-9f761d450615
+- cafe.webp: photo-1554118811-1e0d58224f24
+- hotel.webp: photo-1566073771259-6a8506099945
+- travel.webp: photo-1488646953014-85cb44e25828
+
+Pexels (Pexels License):
+- transport.webp: Abhijit Dey, photo 30520643
+- spices.webp: Trishik Bose, photo 30319219
+- bike.webp: ArtHouse Studio, photo 5015221
+
+Note: The destination and business content is demonstration data for a college project.
